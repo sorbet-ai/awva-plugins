@@ -27,7 +27,7 @@ same design is what the plugins show in a DAW, drawn natively (`DESIGN.md`).
   - macOS: CoreMIDI; a MIDI 2.0 source as UMP, a MIDI 1.0 source as MIDI 1.0 (up-converted by the
     engine component, as in the plugins). Linux: the ALSA sequencer.
   - Audio and MIDI are ioquay's (`core/third_party/ioquay`, Sorbet AI's native audio and MIDI
-    library, shared with Striso Live).
+    library).
   - MPE as the MPE spec has it: the zone from the MPE Configuration Message, each note's pitch bend
     at the bend range the controller sets (RPN 0, 48 semitones by default), channel pressure (or
     poly pressure), CC74. MIDI 2.0: per-note pitch, pressure and timbre. All of it is the engine
